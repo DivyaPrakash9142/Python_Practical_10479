@@ -1,6 +1,6 @@
 
 # Name: Divya Prakash
-# Roll No: RU-25-10479__________
+# Roll No: RU-25-10479
 # Unit: 1
 # Question: 1.2
 
